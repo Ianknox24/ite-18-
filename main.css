@@ -1,0 +1,127 @@
+/* Global */
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: #181818;
+  color: #FFA500;
+  line-height: 1.6;
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+nav {
+  position: fixed;
+  top: 0; left: 0;
+  width: 220px;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  background: #111;
+  border-right: 2px solid #222;
+  display: flex; flex-direction: column;
+}
+nav .nav-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+nav ul {
+  list-style: none;
+  padding: 0; margin: 0;
+  display: flex; flex-direction: column;
+  gap: 1.2rem;
+}
+nav a {
+  display: block;
+  padding: .5rem 1rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #FFA500;
+  text-decoration: none;
+  transition: .2s;
+}
+nav a:hover { background: #FFA500; color: #181818; }
+
+/* Main */
+main {
+  margin-left: 240px;
+  max-width: 900px;
+  width: 100%;
+  padding: 2rem;
+}
+section {
+  background: #232323;
+  padding: 2rem;
+  border-radius: 14px;
+  border: 1px solid #222;
+  margin-bottom: 2.5rem;
+  transition: box-shadow .2s;
+}
+section:hover { box-shadow: 0 6px 24px rgba(255,165,0,.15); }
+
+/* Profile */
+.profile-img {
+  width: 120px; height: 120px;
+  border-radius: 50%;
+  border: 3px solid #FFA500;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+/* Social */
+.social-links a {
+  font-size: 1.2em;
+  margin-right: .6em;
+  color: #FFA500;
+  text-decoration: none;
+}
+.social-links a:hover { color: #fff; }
+
+/* Articles */
+article {
+  background: #181818;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #222;
+  margin-bottom: 1.5rem;
+}
+
+/* Contact */
+.contact-info div { margin-bottom: .5em; }
+.contact-info a {
+  color: #FFA500;
+  text-decoration: none;
+}
+
+/* Footer */
+footer {
+  margin: 2rem 0 1rem;
+  text-align: center;
+  font-size: .9rem;
+  color: #FFA500;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  nav {
+    position: static;
+    width: 100%;
+    min-height: auto;
+    flex-direction: row;
+    align-items: center;
+    padding: 1rem;
+    border-right: none;
+  }
+  nav .nav-title { margin-right: 1.5rem; }
+  nav ul { flex-direction: row; gap: 1rem; }
+  main { margin-left: 0; padding: 1.5rem; }
+}
+@media (max-width: 768px) {
+  .profile-img { width: 90px; height: 90px; }
+}
+@media (max-width: 500px) {
+  nav ul { flex-direction: column; }
+  .profile-img { width: 70px; height: 70px; }
+}
